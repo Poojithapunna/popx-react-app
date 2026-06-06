@@ -1,0 +1,42 @@
+@import "./Home.css";
+
+.card h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #1d2226;
+}
+
+.card input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border: 1px solid #cbcbcb;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.radio-section {
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+
+.radio-section p {
+  color: #1d2226;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.radio-section label {
+  margin-right: 20px;
+  font-size: 14px;
+}
+
+.radio-section input[type="radio"] {
+  width: auto;
+  margin-right: 8px;
+}
+
+.create-btn {
+  margin-top: 150px;
+}

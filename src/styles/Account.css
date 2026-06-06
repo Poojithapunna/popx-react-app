@@ -1,0 +1,40 @@
+@import "./Home.css";
+
+.card h2 {
+  font-size: 22px;
+  color: #1d2226;
+  margin-bottom: 25px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.profile img {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile h3 {
+  font-size: 18px;
+  color: #1d2226;
+  margin-bottom: 5px;
+}
+
+.profile p {
+  color: #555;
+  margin: 0;
+}
+
+.description {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #444;
+  border-bottom: 1px dashed #ddd;
+  padding-bottom: 20px;
+}

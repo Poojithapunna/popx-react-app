@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f7f8f9;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  width: 375px;
+  min-height: 615px;
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  padding: 20px;
+}
+
+.home-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.home-card h1 {
+  font-size: 32px;
+  color: #1d2226;
+  margin-bottom: 10px;
+}
+
+.home-card p {
+  color: #6c757d;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.create-btn {
+  width: 100%;
+  padding: 14px;
+  background: #6c25ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 14px;
+  background: #cebafb;
+  color: #1d2226;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  margin-top: 10px;
+  cursor: pointer;
+}
